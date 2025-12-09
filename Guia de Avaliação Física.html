@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<!-- saved from url=(0078)file:///C:/Users/Noova/Downloads/Guia%20Avalia%C3%A7%C3%A3o%20F%C3%ADsica.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Avaliação Física</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #3d3d3d 0%, #4d4d4d 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #3d3d3d 0%, #4d4d4d 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid #FFD700;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .logo-container img {
+            height: 250px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+            background: transparent;
+        }
+
+        h1 {
+            color: #FFD700;
+            font-size: 2.5em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            color: #fff;
+            font-size: 1em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: #fff;
+            border-left: 5px solid #FFD700;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .section h2 {
+            color: #1a1a1a;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #FFD700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            width: 30px;
+            height: 30px;
+            background: #FFD700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #1a1a1a;
+            font-size: 0.8em;
+        }
+
+        .info-box {
+            background: #f9f9f9;
+            border: 2px solid #FFD700;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+            background: linear-gradient(135deg, #fff 0%, #fffacd 100%);
+        }
+
+        .restriction-box {
+            background: #ffe6e6;
+            border-left: 4px solid #ff4444;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .restriction-box h4 {
+            color: #cc0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .guideline-box {
+            background: #e6f3ff;
+            border-left: 4px solid #0066cc;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .guideline-box h4 {
+            color: #0052a3;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .range-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .range-card {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(255, 215, 0, 0.3);
+        }
+
+        .range-card h3 {
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            opacity: 0.8;
+        }
+
+        .range-card p {
+            font-size: 1.3em;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #FFD700;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .warning-banner {
+            background: #ffe6e6;
+            border: 2px solid #ff4444;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            color: #cc0000;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .disclaimer {
+            background: #f0f0f0;
+            border-left: 4px solid #666;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+            font-size: 0.95em;
+            font-style: italic;
+            color: #555;
+        }
+
+        .separator {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #FFD700, transparent);
+            margin: 30px 0;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #3d3d3d 0%, #4d4d4d 100%);
+            color: #FFD700;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 4px solid #FFD700;
+        }
+
+        .print-button {
+            background: #FFD700;
+            color: #1a1a1a;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 1em;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            box-shadow: 0 4px 8px rgba(255, 215, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .print-button:hover {
+            background: #FFA500;
+            transform: scale(1.05);
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            header {
+                border-bottom: 4px solid #FFD700;
+            }
+            .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="./Guia de Avaliação Física_files/26711b43-c796-43ac-ae07-f0f8b8e3eed6" alt="Logo NOOVA">
+        </div>
+        <h1>Guia de Avaliação Física</h1>
+    </header>
+
+    <button class="print-button" onclick="window.print()">🖨️ Imprimir Documento</button>
+
+    <div class="container">
+        <!-- SEÇÃO 1: BIOIMPEDÂNCIA -->
+        <div class="section">
+            <h2><span class="icon">1</span>Avaliação por Bioimpedância</h2>
+            
+            <div class="info-box">
+                <h3>Faixas de Operação</h3>
+            </div>
+
+            <div class="range-info">
+                <div class="range-card">
+                    <h3>Peso</h3>
+                    <p>5 a 180 Kg</p>
+                </div>
+                <div class="range-card">
+                    <h3>Idade</h3>
+                    <p>3 a 99 anos</p>
+                </div>
+                <div class="range-card">
+                    <h3>Altura</h3>
+                    <p>95 a 220 cm</p>
+                </div>
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="restriction-box">
+                <h4>⛔ NÃO PODEM FAZER O EXAME:</h4>
+                <ul>
+                    <li>Mulheres grávidas ou com suspeita de gravidez</li>
+                    <li>Mulheres que estejam no período menstrual, podendo ser realizado apenas 4 dias após o fim do ciclo</li>
+                    <li>Portadores de marcapasso, Stent ou outro aparelho elétrico implantado no corpo</li>
+                    <li>Pessoas com peças, placas, parafusos, próteses ou implantes metálicos no corpo</li>
+                    <li>Pessoas amputadas (faz-se necessário o contato do eletrodo em 4 pontos - pés e mãos)</li>
+                </ul>
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="guideline-box">
+                <h4>📋 ORIENTAÇÕES PARA REALIZAÇÃO PRÉ-AVALIAÇÃO:</h4>
+                <ul>
+                    <li>Utilizar roupas leves: para homens: calção e camisa leve; para mulheres: short e top, com camiseta leve por cima</li>
+                    <li>Retirar objetos metálicos do corpo antes da avaliação, como relógios, anéis, pulseiras, colares, brincos, piercings e demais acessórios</li>
+                    <li>Não praticar atividade física 24 horas antes da realização da avaliação</li>
+                    <li>Jejum de 4 horas de alimentos e bebidas (inclusive água)</li>
+                    <li>Não ingerir bebidas alcoólicas, cafés, chás, energéticos, refrigerantes ou diuréticos 24 horas antes da realização da avaliação</li>
+                    <li>Urinar antes da realização do exame, a fim de que a bexiga esteja o mais vazia possível</li>
+                    <li>Não utilizar cremes hidratantes ou óleos corporais</li>
+                </ul>
+            </div>
+
+            <div class="warning-banner">
+                ⚠️ QUALQUER PREPARO NÃO REALIZADO IMPEDE A REALIZAÇÃO DO EXAME POR RISCO DE RESULTADO IMPRECISO
+            </div>
+
+            <div class="disclaimer">
+                📌 Aviso: As medições fornecidas são apenas para referência e não substituem uma avaliação médica.
+            </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <!-- SEÇÃO 2: DOBRAS CUTÂNEAS -->
+        <div class="section">
+            <h2><span class="icon">2</span>Avaliação por Dobras Cutâneas</h2>
+
+            <div class="restriction-box">
+                <h4>⛔ NÃO PODEM FAZER O EXAME:</h4>
+                <ul>
+                    <li>Mulheres grávidas, a partir do 2º trimestre</li>
+                    <li>Mulheres que estejam no período menstrual ou pré-menstrual, devendo ser feito preferencialmente entre o 8º e 21º dia do ciclo</li>
+                </ul>
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="guideline-box">
+                <h4>📋 ORIENTAÇÕES PARA REALIZAÇÃO PRÉ-AVALIAÇÃO:</h4>
+                <ul>
+                    <li>Utilizar roupas leves: para homens: calção e camisa leve; para mulheres: short e top, com camiseta leve por cima</li>
+                    <li>Não praticar atividade física de 12 a 24 horas antes da realização da avaliação</li>
+                    <li>Jejum de 2 a 4 horas de alimentos</li>
+                    <li>Evitar a ingestão de líquido em excesso até 1 hora antes da avaliação</li>
+                    <li>Evitar a ingestão de bebidas alcoólicas, cafés, chás, energéticos, refrigerantes ou diuréticos 24 horas antes da realização da avaliação</li>
+                    <li>Não utilizar cremes hidratantes ou óleos corporais</li>
+                </ul>
+            </div>
+
+            <div class="warning-banner">
+                ⚠️ QUALQUER PREPARO NÃO REALIZADO IMPEDE A REALIZAÇÃO DO EXAME POR RISCO DE RESULTADO IMPRECISO
+            </div>
+
+            <div class="disclaimer">
+                📌 Aviso: As medições fornecidas são apenas para referência e não substituem uma avaliação médica.
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 | Guia de Avaliação Física</p>
+    </footer>
+
+</body></html>
